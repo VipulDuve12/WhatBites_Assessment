@@ -1,0 +1,1 @@
+Healthcare Management System – Solution to a technical assessment provided by Whatbites. This project demonstrates backend development using Django and Django REST Framework (DRF), PostgreSQL for database management, and JWT authentication for secure access. It includes features for managing patients, doctors, and healthcare-related data through RESTful APIs.
